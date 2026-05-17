@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: ruoxi-api
+  profiles:
+    active: dev
